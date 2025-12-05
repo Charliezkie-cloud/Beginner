@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Calculator/Calculator.csproj" Id="9c57201b-37fe-42e3-ab9e-2293ae91a5e4" />
+  <Project Path="Student Grade Calculator/Student Grade Calculator.csproj" Id="37c60134-8e01-406d-a3f2-ef0192172e71" />
+  <Project Path="To-Do List Manager/To-Do List Manager.csproj" Id="31c71ef3-57f6-493b-a027-b10164239c16" />
+</Solution>
